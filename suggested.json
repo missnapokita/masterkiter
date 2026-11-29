@@ -1,5 +1,13 @@
 [
   {
+    "hero_name": "Fanny",
+    "skin_name": "Galactic Starhawk",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90SGcf5CUdCzIAUQHWMwo4gCm8YRTngSnh8e4Eu4ut7cRvYJyg9q8lzAE&s=10",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_3391df36d6dcc54dd1c417098e15ec59.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/fanny_def_legend.zip",
+    "hero_id": "Fanny"
+  },
+  {
     "hero_name": "Bane",
     "skin_name": "Mr. Krabs",
     "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HS5bnH_W0AAlxfa.jpg",
