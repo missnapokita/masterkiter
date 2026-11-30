@@ -8,83 +8,35 @@
     "hero_id": "Fanny"
   },
   {
-    "hero_name": "Bane",
-    "skin_name": "Mr. Krabs",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HS5bnH_W0AAlxfa.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_7e4e74bb161da0f477cc0d1819fa39e6.png",
-    "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/5a3c2066-mvjpk12t-1-1a1a2-bane-krabs.zip",
-    "hero_id": "Bane"
-  },
-  {
-    "hero_name": "Aldous",
-    "skin_name": "Oni Kabuto",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HS5cCYXWMAALGWn.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0eb32187d08f14779585a8be53b83f01.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Aldous%20annualstar.zip",
-    "hero_id": "Aldous"
-  },
-  {
-    "hero_name": "Grock",
-    "skin_name": "Colossus of Light",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HS5cYo4X0AA7dLA.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_36822d5dd75500966a5e0febc7dff059.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Grock%20FMVP.zip",
-    "hero_id": "Grock"
-  },
-  {
-    "hero_name": "Lapu-Lapu",
-    "skin_name": "Aurora Gaming",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HULSG06bIAAwmGl.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_28036c4584c914c5aad4d2feeafb2452.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Lapulapu%20champion.zip",
-    "hero_id": "Lapu-Lapu"
-  },
-  {
-    "hero_name": "Valentina",
-    "skin_name": "Jewel of Envy",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HSfcdS4XMAAD7DD.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_24837021ec9d7aaf41b13fa55b6d13c9.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Valentina%20myth.zip",
-    "hero_id": "Valentina"
+    "hero_name": "Alucard",
+    "skin_name": "Obsidian Blade",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Alucard_Obsidian_Blade.png/revision/latest?cb=20260202013614",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0f51b6906e08897aa02330d65b0deeac.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alucard_def_legend.zip",
+    "hero_id": "Alucard"
   },
   {
     "hero_name": "Kagura",
     "skin_name": "Feast of Eternity",
     "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HOjSZTwaMAA5-lO.jpg",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_da424b020b8ac8235d64a1b8a09aa749.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Kagura%20Legend.zip",
+    "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/kagura_def_legend.zip",
     "hero_id": "Kagura"
   },
   {
-    "hero_name": "Lylia",
-    "skin_name": "Dragon Charmer",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HS5b6BwXoAEnrbF.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_706573f138055c3df3df94948b4f26bd.png",
-    "script": "https://github.com/azizboy2007/TD2389ROP111/raw/refs/heads/main/Lylia%20Collector.zip",
-    "hero_id": "Lylia"
+    "hero_name": "Alpha",
+    "skin_name": "Revenant of Roses",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Alpha_%28Revenant_of_Roses%29.jpg/revision/latest?cb=20250301020356",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_86c9f91f530727db6498f920d19180d1.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alpha_def_legend.zip",
+    "hero_id": "Alpha"
   },
   {
-    "hero_name": "Bruno",
-    "skin_name": "The Purifier",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/collector/HQ0T_cOXgAAemmo.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_ff39deb9c6afec3d977fdbe9d86f78cb.png",
-    "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2770721f-muwq47p7-1-r89o6-brun-collector.zip",
-    "hero_id": "Bruno"
-  },
-  {
-    "hero_name": "Obsidia",
-    "skin_name": "Imperatrix Arashi",
-    "image": "https://raw.githubusercontent.com/missnapokita/anime_aug26/main/img/selena-obsidia-aspirants-skin-splash-art-v0-cbjo33hz24jh1.jpg",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_2_1_18/100_9c3daef5625bfade5c4cb8a219845dd3.png",
-    "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/obsidia%20aspi.zip",
-    "hero_id": "Obsidia"
-  },
-  {
-    "hero_name": "Selena",
-    "skin_name": "Silverbolt Raiko",
-    "image": "https://github.com/Mr-Nutcracker/splashdog/raw/main/selena-obsidia-aspirants-skin-splash-art-v0-ktl48a8z24jh1.jpg",
-    "head": "https://github.com/azizboy2007/ZongHubSCRIPT/raw/main/IC%20SELENA.png",
-    "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/sele%20aspi.zip",
-    "hero_id": "Selena"
+    "hero_name": "Saber",
+    "skin_name": "Codename Storm",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Saber_%28Codename-Storm%29.png/revision/latest?cb=20260102012009",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_6bbfac806f29d29f17fea9e98d2d2fee.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_legend.zip",
+    "hero_id": "Saber"
   }
 ]
