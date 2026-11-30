@@ -787,7 +787,7 @@
           "id": "alpha_001",
           "skin_name": "Backup",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Hero281-portrait.png/revision/latest?cb=20240517115107",
-          "script": "https://github.com/tin0521/ff/raw/main/alpha_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alpha_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -961,7 +961,7 @@
           "id": "alpha_007",
           "skin_name": "Revenant of Roses",
           "image": "https://pbs.twimg.com/media/GlboX4PbkAAXXgh?format=jpg&name=small",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/3ddfb9e3-mwcydfq5-1-yye9l-alpha-legend.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alpha_def_legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -1008,7 +1008,7 @@
           "id": "alucard_001",
           "skin_name": "Backup",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/Hero071-portrait.png/revision/latest?cb=20240605132947",
-          "script": "https://github.com/zetsuya05/january/raw/main/alucard_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alucard_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -1095,7 +1095,7 @@
           "id": "alucard_004",
           "skin_name": "Obsidian Blade",
           "image": "https://github.com/Mexi23/Feb_2026/raw/refs/heads/main/orca-image-1328348968.jpeg.jpeg",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/7431bb17-mwcydoj2-1-azevh-alu-legend.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alucard_def_legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -7320,7 +7320,7 @@
           "id": "fanny_001",
           "skin_name": "backup",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Hero171-portrait.png/revision/latest?cb=20240605151224",
-          "script": "https://github.com/tin0521/dec2025/raw/refs/heads/main/fanny_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/fanny_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -7337,7 +7337,7 @@
           "id": "fanny_002",
           "skin_name": "Galactic Starhawk",
           "image": "https://github.com/tin0521/January_2026/blob/main/fanny%20legend.jpg?raw=true",
-          "script": "https://github.com/zetsuya05/nov29/raw/main/fanny_def_legend.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/fanny_def_legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -8924,7 +8924,7 @@
           "id": "granger_001",
           "skin_name": "Backup",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero791-portrait.png/revision/latest?cb=20220525165830",
-          "script": "https://github.com/zetsuya05/january/raw/main/granger_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/granger_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -9191,7 +9191,7 @@
           "id": "granger_010",
           "skin_name": "Cosmic Finality",
           "image": "https://github.com/zetsuya05/january/raw/main/granger_primeimage.jpg",
-          "script": "https://github.com/zetsuya05/january/raw/main/granger_prime.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/granger_def_prime.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -13115,7 +13115,7 @@
           "id": "kagura_001",
           "skin_name": "Onmyouji Master",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/Hero251-portrait.png/revision/latest?cb=20240504224342",
-          "script": "https://github.com/zetsuya05/january/raw/main/kagura_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/kagura_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -13144,7 +13144,7 @@
           "id": "kagura_011",
           "skin_name": "Feast of Enternity",
           "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/port/kagura.png",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/0151a0fa-mwcylmru-1-tcy9x-kagura-legend.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/kagura_def_legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -15645,7 +15645,7 @@
           "id": "lesley_001",
           "skin_name": "Backup",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero531-portrait.png/revision/latest?cb=20240623134201",
-          "script": "https://github.com/tin0521/mm/raw/refs/heads/main/lesley_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/Leslie_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -15790,7 +15790,7 @@
           "id": "lesley_006",
           "skin_name": "",
           "image": "https://github.com/Mexi23/my-gamedistribution-site/raw/refs/heads/main/lesley_legendPort.png",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/4a663137-mwcyn02q-1-r0md8-les-legend.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/Leslie_def_legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -16411,7 +16411,7 @@
           "id": "lukas_002",
           "skin_name": "Naruto",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero1273-portrait.png/revision/latest?cb=20250411101452",
-          "script": "https://github.com/tin0521/ff/raw/main/lukas_naruto.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/lukas_def_naruto.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -19632,7 +19632,7 @@
           "id": "obsidia_001",
           "skin_name": "Backup",
           "image": "https://github.com/zetsuya05/january_2026/raw/main/h.png",
-          "script": "https://github.com/azizboy2007/KAIZERUSDSKTOP2026/raw/main/F1%20OBSIDIA%20STARLIGHT.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/obsidia_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -19661,7 +19661,7 @@
           "id": "obsidia_003",
           "skin_name": "Impeatrix Arashi",
           "image": "https://raw.githubusercontent.com/missnapokita/anime_aug26/main/img/obsidia%20aspi.png",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/6875677e-mwcynkjo-1-hk57x-obsidia-aspi.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/obsidia_def_aspirant.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -21463,12 +21463,12 @@
       "skins": [
         {
           "id": "saber_001",
+          "skin_name": "Wandering Sword",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero031-portrait.png/revision/latest/scale-to-width-down/150?cb=20250406000702",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/saber_backup.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_backup.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
-          "skin_name": "Wandering Sword",
           "name": ""
         },
         {
@@ -21485,7 +21485,7 @@
           "id": "saber_003",
           "skin_name": "Codename - Storm",
           "image": "https://github.com/Mexica23/april_images/raw/refs/heads/main/saber_legendPor.jpg",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2d6d9a96-mwcyo12o-1-me2a9-saber-legend-n.zip",
+          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
