@@ -34,9 +34,25 @@
   {
     "hero_name": "Saber",
     "skin_name": "Codename Storm",
-    "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Saber_%28Codename-Storm%29.png/revision/latest?cb=20260102012009",
+    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(10).jpeg",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_6bbfac806f29d29f17fea9e98d2d2fee.png",
     "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_legend.zip",
     "hero_id": "Saber"
+  },
+  {
+    "hero_name": "Lukas",
+    "skin_name": "Naruto",
+    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(11).jpeg",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_1_9_20/100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/lukas_def_naruto.zip",
+    "hero_id": "Lukas"
+  },
+  {
+    "hero_name": "Obsidia",
+    "skin_name": "Impeatrix Arashi",
+    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053725392.jpg",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_1_9_20/100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/obsidia_def_aspirant.zip",
+    "hero_id": "Obsidia"
   }
 ]
