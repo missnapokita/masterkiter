@@ -144,7 +144,7 @@
           "id": "akai_002",
           "skin_name": "Kung Fu Panda",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero098-portrait.png/revision/latest?cb=20220804115325",
-          "script": "https://github.com/tin0521/tnk/raw/main/akai_kungfu.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/c4f81a6c-mx62xgux-1-8n9hi-akai-kung.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -961,7 +961,7 @@
           "id": "alpha_007",
           "skin_name": "Revenant of Roses",
           "image": "https://pbs.twimg.com/media/GlboX4PbkAAXXgh?format=jpg&name=small",
-          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alpha_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/4674bf45-mx5plxco-1-5bhdg-alpha-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -1095,7 +1095,7 @@
           "id": "alucard_004",
           "skin_name": "Obsidian Blade",
           "image": "https://github.com/Mexi23/Feb_2026/raw/refs/heads/main/orca-image-1328348968.jpeg.jpeg",
-          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alucard_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/c3ede721-mx5pmlgi-1-2drtr-alu-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -2208,7 +2208,7 @@
           "id": "aurora_002",
           "skin_name": "Kula Diamond",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Hero366-portrait.png/revision/latest?cb=20240212112500",
-          "script": "https://github.com/tin0521/mge/raw/main/aurora_kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/591617b5-mx5puyvy-1-n6dgb-aurora-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -3704,7 +3704,7 @@
           "id": "benedetta_004",
           "skin_name": "Panigale V4S Rider",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Hero976-portrait.png/revision/latest?cb=20230917045324",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/benedetta_ducati.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/be76c4cb-mx61xfs9-1-8ai0l-bene-duc.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -3820,7 +3820,7 @@
           "id": "benedetta_008",
           "skin_name": "Phantom Mirage",
           "image": "https://pbs.twimg.com/media/Glbn0L0a4AAYqoP?format=jpg",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/benedetta_covenant.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/b1d267ff-mx61ufw5-1-sn8xu-bene-cov.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -4142,7 +4142,7 @@
           "id": "bruno_003",
           "skin_name": "Firebolt",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Hero126-portrait.png/revision/latest?cb=20220525164552",
-          "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/hero/bruno%20hero.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/84ef13f9-mx62d72n-1-3dxwo-bruno-hero.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -4445,35 +4445,6 @@
           "name": ""
         },
         {
-          "id": "cecilion_002",
-          "skin_name": "Vessel of Gluttony",
-          "image": "https://github.com/tin0521/January_2026/blob/main/cecilion%20soul.jpg?raw=true",
-          "script": "https://github.com/tin0521/January_2026/raw/refs/heads/main/Ceciliom_Def_SoulVessel.zip",
-          "featured": true,
-          "enabled": true,
-          "tags": [
-            {
-              "id": "soul_vessel",
-              "name": "soul vessel",
-              "icon": "",
-              "file": ""
-            },
-            {
-              "id": "cecilion",
-              "name": "cecilion",
-              "icon": "",
-              "file": ""
-            },
-            {
-              "id": "mage",
-              "name": "mage",
-              "icon": "",
-              "file": ""
-            }
-          ],
-          "name": ""
-        },
-        {
           "id": "cecilion_003",
           "skin_name": "Crimson Wings",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/42/Hero916-portrait.png/revision/latest?cb=20220915122137",
@@ -4503,47 +4474,18 @@
           "name": ""
         },
         {
-          "id": "cecilion_004",
-          "skin_name": "The Illusionist",
-          "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Hero913-portrait.png/revision/latest?cb=20220525170200",
-          "script": "https://github.com/tin0521/mge/raw/main/cecilion_theillusion.zip",
+          "id": "cecilion_007",
+          "skin_name": "Hisoka",
+          "image": "https://i.imgur.com/K2zTrYN.png",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/e48826f7-mx62g6u7-1-qkr0o-cecilion-h.zip",
           "featured": false,
           "enabled": true,
           "tags": [
             {
-              "id": "elite",
-              "name": "Elite",
-              "icon": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Elite_Skin_Tag.png/revision/latest/scale-to-width-down/75",
-              "file": "Elite Skin Tag.png"
-            },
-            {
-              "id": "cecilion",
-              "name": "cecilion",
+              "id": "hxh",
+              "name": "hxh",
               "icon": "",
               "file": ""
-            },
-            {
-              "id": "mage",
-              "name": "mage",
-              "icon": "",
-              "file": ""
-            }
-          ],
-          "name": ""
-        },
-        {
-          "id": "cecilion_005",
-          "skin_name": "Stargazer",
-          "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/98/Hero915-portrait.png/revision/latest?cb=20220525170202",
-          "script": "https://github.com/tin0521/mge/raw/main/cecilion_stargazer.zip",
-          "featured": false,
-          "enabled": true,
-          "tags": [
-            {
-              "id": "starlight",
-              "name": "Starlight",
-              "icon": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Starlight_Skin_Tag.png/revision/latest/scale-to-width-down/75",
-              "file": "Starlight Skin Tag.png"
             },
             {
               "id": "cecilion",
@@ -4590,16 +4532,74 @@
           "name": ""
         },
         {
-          "id": "cecilion_007",
-          "skin_name": "Hisoka",
-          "image": "https://i.imgur.com/K2zTrYN.png",
-          "script": "https://github.com/tin0521/mge/raw/main/cecilion_hisoka.zip",
+          "id": "cecilion_005",
+          "skin_name": "Stargazer",
+          "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/98/Hero915-portrait.png/revision/latest?cb=20220525170202",
+          "script": "https://github.com/tin0521/mge/raw/main/cecilion_stargazer.zip",
           "featured": false,
           "enabled": true,
           "tags": [
             {
-              "id": "hxh",
-              "name": "hxh",
+              "id": "starlight",
+              "name": "Starlight",
+              "icon": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Starlight_Skin_Tag.png/revision/latest/scale-to-width-down/75",
+              "file": "Starlight Skin Tag.png"
+            },
+            {
+              "id": "cecilion",
+              "name": "cecilion",
+              "icon": "",
+              "file": ""
+            },
+            {
+              "id": "mage",
+              "name": "mage",
+              "icon": "",
+              "file": ""
+            }
+          ],
+          "name": ""
+        },
+        {
+          "id": "cecilion_004",
+          "skin_name": "The Illusionist",
+          "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Hero913-portrait.png/revision/latest?cb=20220525170200",
+          "script": "https://github.com/tin0521/mge/raw/main/cecilion_theillusion.zip",
+          "featured": false,
+          "enabled": true,
+          "tags": [
+            {
+              "id": "elite",
+              "name": "Elite",
+              "icon": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Elite_Skin_Tag.png/revision/latest/scale-to-width-down/75",
+              "file": "Elite Skin Tag.png"
+            },
+            {
+              "id": "cecilion",
+              "name": "cecilion",
+              "icon": "",
+              "file": ""
+            },
+            {
+              "id": "mage",
+              "name": "mage",
+              "icon": "",
+              "file": ""
+            }
+          ],
+          "name": ""
+        },
+        {
+          "id": "cecilion_002",
+          "skin_name": "Vessel of Gluttony",
+          "image": "https://github.com/tin0521/January_2026/blob/main/cecilion%20soul.jpg?raw=true",
+          "script": "https://github.com/tin0521/January_2026/raw/refs/heads/main/Ceciliom_Def_SoulVessel.zip",
+          "featured": true,
+          "enabled": true,
+          "tags": [
+            {
+              "id": "soul_vessel",
+              "name": "soul vessel",
               "icon": "",
               "file": ""
             },
@@ -5009,7 +5009,7 @@
           "id": "chou_003",
           "skin_name": "Iori Yagami",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3c/Hero266-portrait.png/revision/latest?cb=20220525164854",
-          "script": "https://github.com/Meow00001/Files/raw/main/Chou/Chou%20Default/Chou%20KOF.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9bf92f76-mx5pvfew-1-q84tm-chou-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -5026,7 +5026,7 @@
           "id": "chou_004",
           "skin_name": "Thunderfist",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero268-portrait.png/revision/latest?cb=20220525164856",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/47c5f5c1-muvdvczy-1-xncn1-chou-hero.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/1ead9178-mx62dgas-1-t4n2p-chou-hero.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -6342,7 +6342,7 @@
           "id": "dyrroth_003",
           "skin_name": "Orochi Chris",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero853-portrait.png/revision/latest?cb=20220525170033",
-          "script": "https://github.com/Meow00001/Files/raw/main/Dyrroth/Dyrroth%20Default/Dyrroth%20KOF.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/785ea902-mx5pvyhf-1-mqup7-dy-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -6793,7 +6793,7 @@
           "id": "esmeralda_007",
           "skin_name": "The Foreseer",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Hero817-portrait.png/revision/latest?cb=20220525165938",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/1dab372e-muve0yk6-1-fv7ui-esme-hero.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/cb8ad127-mx62dv4f-1-z37yy-esme-hero.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -7099,7 +7099,7 @@
           "id": "eudora_002",
           "skin_name": "Atomic Pop Eudora",
           "image": "https://github.com/Mexi23/others_2026/raw/refs/heads/main/20260309_120503.jpg",
-          "script": "https://github.com/Mexi23/others_2026/raw/refs/heads/main/eudora_covenant.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/bd0cb9f1-mx61uvvs-1-chg6e-eudora-cov.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -7327,7 +7327,7 @@
           "id": "fanny_002",
           "skin_name": "Galactic Starhawk",
           "image": "https://github.com/tin0521/January_2026/blob/main/fanny%20legend.jpg?raw=true",
-          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/fanny_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/0530bfb1-mx5pn0mx-1-0l25y-fanny-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -7944,7 +7944,7 @@
           "id": "franco_005",
           "skin_name": "King of Hell",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7e/Hero109-portrait.png/revision/latest?cb=20221216103123",
-          "script": "https://github.com/tin0521/tnk/raw/main/franco_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/93e04f64-mx5pnhay-1-wxx9n-franco-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -8250,7 +8250,7 @@
           "id": "freya_002",
           "skin_name": "",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero102210-portrait.png/revision/latest?cb=20240114101726",
-          "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/legend/frey%20legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/193e95d6-mx5pnuo4-1-9gfa3-freya-legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -8755,7 +8755,7 @@
           "id": "gord_003",
           "skin_name": "Conqueror",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero234-portrait.png/revision/latest?cb=20240114091737",
-          "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/legend/gord%20legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/00c89dc3-mx5poccu-1-2z18t-gord-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -8972,7 +8972,7 @@
           "id": "granger_003",
           "skin_name": "Exorcist Granger",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Hero107910-portrait.png/revision/latest?cb=20240520065936",
-          "script": "https://github.com/tin0521/mm/raw/main/granger_exorcist.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/e919d646-mx61zurt-1-xkx53-granger-exo.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -9007,7 +9007,7 @@
           "id": "granger_004",
           "skin_name": "Starfall Knight",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9a/Hero797-portrait.png/revision/latest?cb=20220525165846",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/03d64b81-mx5p1h9z-1-dg5gd-granger-legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/cad7c385-mx5poox8-1-alvy9-granger-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -9633,7 +9633,7 @@
           "id": "guinevere_004",
           "skin_name": "Athena Asamiya",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Hero803-portrait.png/revision/latest?cb=20220525165906",
-          "script": "https://github.com/Meow00001/Files/raw/main/Guinevere/Guinevere%20Default/Guinevere%20KOF.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/c15c5f22-mx5pw9us-1-r78bj-guin-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -9662,7 +9662,7 @@
           "id": "guinevere_005",
           "skin_name": "Psion of Tomorrow",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Hero809-portrait.png/revision/latest?cb=20220525165927",
-          "script": "https://github.com/Meow00001/Files/raw/main/Guinevere/Guinevere%20Default/Guinevere%20Legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/f63237b6-mx5pp25u-1-wjbyy-guin-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -10028,7 +10028,7 @@
           "id": "gusion_006",
           "skin_name": "K'",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Hero567-portrait.png/revision/latest?cb=20220525165449",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/gusion_kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/e4449930-mx5px79d-1-pqm17-gus-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -10057,7 +10057,7 @@
           "id": "gusion_007",
           "skin_name": "Cosmic Gleam",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e0/Hero568-portrait.png/revision/latest?cb=20220525165451",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/gusion_cosmicgleam.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/d7ab48ba-mx5ppeop-1-prjrl-gus-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -10735,7 +10735,7 @@
           "id": "harith_005",
           "skin_name": "Killua",
           "image": "https://i.imgur.com/J9fpoZr.png",
-          "script": "https://github.com/Mexica23/April_2026_3/raw/refs/heads/main/harith_def_hunter.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/396bad0b-mx62h3ib-1-itups-harith-h.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -11225,7 +11225,7 @@
           "id": "hayabusa_005",
           "skin_name": "Exorcist Hayabusa",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/64/Hero102110-portrait.png/revision/latest?cb=20240520070715",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/hayabusa_exorcist.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/6345e221-mx6204vz-1-ebcd0-haya-exo.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -11927,7 +11927,7 @@
           "id": "irithel_003",
           "skin_name": "Monster SP Rider",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero437-portrait.png/revision/latest?cb=20230917045310",
-          "script": "https://github.com/tin0521/mm/raw/main/irithel_ducati.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9ce5b604-mx61xwot-1-hn26m-irithel-duc.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -12560,7 +12560,7 @@
           "id": "johnson_005",
           "skin_name": "Sovereign of Realms",
           "image": "https://pbs.twimg.com/media/GcWB3PdWAAA3xp_?format=jpg&name=large",
-          "script": "https://github.com/tin0521/tnk/raw/main/johnson_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/346883ae-mx5ppqu2-1-hu9rn-js-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -12818,7 +12818,7 @@
           "id": "julian_003",
           "skin_name": "Megumi Fushiguro",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Hero1163-portrait.png/revision/latest?cb=20230212035450",
-          "script": "https://github.com/Mr-Nutcracker/ntx/raw/main/Julian/JJKRevamp/Julian%20X%20Megumi%20Revamp%20Replace%20Default%20-%5B%20Nutx%2CK4%2CXvrnn%20%5D.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/3a47745a-mx62twe3-1-yh9id-julian-jjk.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -13231,7 +13231,7 @@
           "id": "kagura_005",
           "skin_name": "Exorcist Kagura",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d6/Hero258-portrait.png/revision/latest?cb=20220915121143",
-          "script": "https://github.com/tin0521/mge/raw/main/kagura_exorcist.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/5194b96b-mx620lbn-1-dw45w-kag-exo.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -13694,7 +13694,7 @@
           "id": "karina_003",
           "skin_name": "Leona",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3d/Hero087-portrait.png/revision/latest?cb=20220525164500",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/c557eb66-mwcymfap-1-q1aso-karina-kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/f9cbe289-mx5pxlcd-1-1azj5-karina-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -14730,7 +14730,7 @@
           "id": "lancelot_007",
           "skin_name": "Swordmaster",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero478-portrait.png/revision/latest?cb=20220525165251",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/lancelot_swordmaster.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/3777bbf4-mx62e422-1-m0qd9-lance-hero.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -15570,7 +15570,7 @@
           "id": "leomord_008",
           "skin_name": "Diavel V4 Rider",
           "image": "https://pbs.twimg.com/media/GWtLCzRXMAAW6BS?format=jpg&name=large",
-          "script": "https://github.com/tin0521/ff/raw/main/leomord_ducati.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/b7e84d8f-mx61ycqz-1-xztq7-leo-duc.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -15781,7 +15781,7 @@
           "id": "lesley_006",
           "skin_name": "",
           "image": "https://github.com/Mexi23/my-gamedistribution-site/raw/refs/heads/main/lesley_legendPort.png",
-          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/Leslie_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/eb4d6b25-mx5pq5iy-1-v4z0p-lesley-legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -15885,7 +15885,7 @@
           "id": "lesley_010",
           "skin_name": "Duchess of Tides",
           "image": "https://pbs.twimg.com/media/Glbns_1bwAQydIU?format=jpg&name=medium",
-          "script": "https://github.com/tin0521/mm/raw/refs/heads/main/lesley_covenant.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9f2b0b8d-mx61vakt-1-reui0-lesley-cov.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -16067,7 +16067,7 @@
           "id": "ling_005",
           "skin_name": "Lord Shen",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Hero848-portrait.png/revision/latest?cb=20220804115337",
-          "script": "https://github.com/tin0521/assn/raw/refs/heads/main/ling_lordshen.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/7152065a-mx62xxc4-1-lq9m0-ling-kung.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -16555,7 +16555,7 @@
           "id": "lunox_005",
           "skin_name": "Divine Goddess",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/Hero689-portrait.png/revision/latest?cb=20230623125739",
-          "script": "https://github.com/Mexica23/April_2026_3/raw/refs/heads/main/lunox_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/32285755-mx6321sm-1-b7c02-lunox-legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -16929,7 +16929,7 @@
           "id": "lylia_002",
           "skin_name": "Phantasmal Revelry",
           "image": "https://github.com/Mexi23/others_2026/raw/main/20260309_131018.jpg",
-          "script": "https://github.com/Mexi23/others_2026/raw/main/lylia_covenant.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2b335288-mx61vply-1-jscj4-lylia-cov.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -17332,7 +17332,7 @@
           "id": "masha_002",
           "skin_name": "Mai Shiranui",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f3/Hero887-portrait.png/revision/latest?cb=20240430024127",
-          "script": "https://github.com/tin0521/ff/raw/main/masha_kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/011df359-mx5py039-1-hqdo2-masha-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -17638,7 +17638,7 @@
           "id": "melissa_002",
           "skin_name": "Nobara Kugisaki",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero1143-portrait.png/revision/latest?cb=20230212035448",
-          "script": "https://github.com/Mr-Nutcracker/ntx/raw/main/Melissa/Melissa%20Default/Melissa%20X%20Nobara%20Revamp%20Replace%20Default%20-%5BK4%2CNutx%2CXvrn%5D.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/f5225f3f-mx62ubz5-1-rjxct-melissa-jjk.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -18136,7 +18136,7 @@
           "id": "miya_003",
           "skin_name": "Modena Butterfly",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Hero016-portrait.png/revision/latest?cb=20220525164230",
-          "script": "https://github.com/tin0521/mm/raw/main/miya_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/8371a903-mx5pqm7t-1-fcgfq-miya-legend.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -19309,7 +19309,7 @@
           "id": "natan_007",
           "skin_name": "Sanguine Steward",
           "image": "https://github.com/Mexi23/others_2026/raw/main/20260309_131734.jpg",
-          "script": "https://github.com/Mexica23/April_2026_3/raw/refs/heads/main/nathan_def_covenant.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/44aa4bff-mx61w55q-1-f0l8m-natan-cov.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -20008,7 +20008,7 @@
           "id": "paquito_003",
           "skin_name": "Terry Bogard",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Hero1038-portrait.png/revision/latest?cb=20240430024904",
-          "script": "https://github.com/tin0521/ff/raw/refs/heads/main/pacquito_kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/60f06588-mx5pzes3-1-3rki0-paquito-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -21476,7 +21476,7 @@
           "id": "saber_003",
           "skin_name": "Codename - Storm",
           "image": "https://github.com/Mexica23/april_images/raw/refs/heads/main/saber_legendPor.jpg",
-          "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_legend.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/b9f02c4e-mx5pr026-1-zj1g8-saber-legend.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -22589,7 +22589,7 @@
           "id": "thamuz_002",
           "skin_name": "Fenei Kai",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero725-portrait.png/revision/latest?cb=20220804115335",
-          "script": "https://github.com/tin0521/ff/raw/main/thamuz_kungfu.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9e3a8c4d-mx62yehx-1-kdrth-thamuz-kung.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -23170,7 +23170,7 @@
           "id": "vale_004",
           "skin_name": "Blizzard Storm",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bd/Hero663-portrait.png/revision/latest?cb=20220525165647",
-          "script": "https://github.com/tin0521/mge/raw/main/vale_dawning.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/4d2639ab-mx62esm7-1-1as8u-vale-hero.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -23515,7 +23515,7 @@
           "id": "valir_002",
           "skin_name": "Kyo Kusanagi",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero105711-portrait.png/revision/latest?cb=20250106155738",
-          "script": "https://github.com/tin0521/mge/raw/main/valir_kof.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/4d3ff6f1-mx5q0t8r-1-564pv-valir-kof.zip",
           "featured": true,
           "enabled": true,
           "tags": [
@@ -24475,7 +24475,7 @@
           "id": "xavier_003",
           "skin_name": "Satoru Gojo",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Hero1153-portrait.png/revision/latest?cb=20230212035449",
-          "script": "https://github.com/Mr-Nutcracker/ntx/raw/main/Xavier/JJK%20Revamped/Xavier%20X%20Satoru%20Replace%20Default%20-%5BK4%2CNutx%2CXvrn%5D.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/4d966f02-mx62vcq6-1-ut78m-xavier-jjk.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -24897,7 +24897,7 @@
           "id": "yin_005",
           "skin_name": "Yuji Itadori",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f7/Hero1134-portrait.png/revision/latest?cb=20230212035447",
-          "script": "https://github.com/Mr-Nutcracker/ntx/raw/main/Yin/Yin%20Default/Yin%20Replace%20Skins/Yin%20X%20Itadori%20Revamp%20Blackflash%20Mode%20Replace%20Default%20-%5BK4%2CNutx%2CXvrn%5D.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/14bbd995-mx62vuuh-1-fra1x-yin-jjk.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -25060,7 +25060,7 @@
           "id": "yu_zhong_004",
           "skin_name": "Exorcist Yu Zhong",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f8/Hero955-portrait.png/revision/latest?cb=20220915122237",
-          "script": "https://github.com/tin0521/ff/raw/main/yuzhong_exorcist.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/26dddfc3-mx6212ok-1-p3f9x-yz-exo.zip",
           "featured": false,
           "enabled": true,
           "tags": [
