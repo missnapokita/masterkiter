@@ -394,7 +394,7 @@
           "id": "aldous_003",
           "skin_name": "Starscream",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero648-portrait.png/revision/latest?cb=20220525165625",
-          "script": "https://github.com/tin0521/neww/raw/main/aldous_transformer.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/22c194a1-mxh348lb-1-336be-aldous-trans.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -1153,7 +1153,7 @@
           "id": "alucard_006",
           "skin_name": "Obi-wan Kenobi",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero100710-portrait.png/revision/latest?cb=20220802034527",
-          "script": "https://github.com/tin0521/ff/raw/refs/heads/main/alucard_starwars.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/3842232f-mxh2fsbe-1-fklil-alu-wars.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -1614,7 +1614,7 @@
           "id": "argus_007",
           "skin_name": "Raiden Maru",
           "image": "https://raw.githubusercontent.com/missnapokita/vulcan-skins/main/HLqK_vSbUAAxJ96.jpg",
-          "script": "https://raw.githubusercontent.com/missnapokita/vulcan-skins/main/argus%20vulcan.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/39a5077d-mxh2zb7a-1-1p6mi-argus-vulcan.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -1692,7 +1692,7 @@
           "id": "argus_004",
           "skin_name": "Darth Vader",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Hero456-portrait.png/revision/latest?cb=20220525165232",
-          "script": "https://github.com/tin0521/ff/raw/main/argus_starwars.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/5d0954ef-mxh2gafc-1-dctfv-argus-wars.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -2601,7 +2601,7 @@
           "id": "balmond_007",
           "skin_name": "Vulcan Lionheart",
           "image": "https://raw.githubusercontent.com/missnapokita/june26-image/main/Hero100211_CAB_8d7da51e003a9a66c121dd761f8b401c.png",
-          "script": "https://raw.githubusercontent.com/missnapokita/vulcan-skins/main/balmond%20vulcan.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/698d6506-mxh2zy9f-1-lulg4-balmond-vulcan.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -2790,6 +2790,16 @@
           "name": ""
         },
         {
+          "id": "bane_007",
+          "skin_name": "Mr. Krabs",
+          "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/port/bane.png",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/abf208a0-mxh1z9t7-1-sh1z4-bane-sp.zip",
+          "featured": false,
+          "enabled": true,
+          "tags": [],
+          "name": ""
+        },
+        {
           "id": "bane_002",
           "skin_name": "Castle Master",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d8/Hero112-portrait.png/revision/latest?cb=20220525164539",
@@ -2932,16 +2942,6 @@
               "file": ""
             }
           ],
-          "name": ""
-        },
-        {
-          "id": "bane_007",
-          "skin_name": "Mr. Krabs",
-          "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/port/bane.png",
-          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/5a3c2066-mvjpk12t-1-1a1a2-bane-krabs.zip",
-          "featured": false,
-          "enabled": true,
-          "tags": [],
           "name": ""
         }
       ]
@@ -4965,7 +4965,7 @@
           "id": "chou_013",
           "skin_name": "Ken",
           "image": "https://raw.githubusercontent.com/missnapokita/june26-image/main/Hero102614_CAB_700994e81bbeccef29b210095397de63.png",
-          "script": "https://github.com/missnapokita/sep26/raw/refs/heads/main/chou%20st.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/d4a5a196-mxh2kcp8-1-zjq8k-chou-s.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -4982,7 +4982,7 @@
           "id": "chou_014",
           "skin_name": "Ken 2",
           "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/ken%202.png",
-          "script": "https://github.com/Meow00001/Files/raw/main/Chou/Chou%20Default/Chou%20Street%20Figther%20-%20Ken%20(Outfit%201).zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/db60904f-mxh2ktrc-1-8j6ai-chou-s1.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -5984,6 +5984,35 @@
           "name": ""
         },
         {
+          "id": "cyclops_007",
+          "skin_name": "Spongebob",
+          "image": "https://github.com/tin0521/dec2025/raw/main/cyclops_sponge.png",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/0a0ca11b-mxh1zt8b-1-noq2o-cyclops-sp.zip",
+          "featured": false,
+          "enabled": true,
+          "tags": [
+            {
+              "id": "spongebob",
+              "name": "spongebob",
+              "icon": "",
+              "file": ""
+            },
+            {
+              "id": "cyclops",
+              "name": "cyclops",
+              "icon": "",
+              "file": ""
+            },
+            {
+              "id": "mage",
+              "name": "mage",
+              "icon": "",
+              "file": ""
+            }
+          ],
+          "name": ""
+        },
+        {
           "id": "cyclops_002",
           "skin_name": "Yokai Warlock",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero339-portrait.png/revision/latest?cb=20230317102253",
@@ -6074,7 +6103,7 @@
           "id": "cyclops_005",
           "skin_name": "Master Yoda",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Hero337-portrait.png/revision/latest?cb=20220525165031",
-          "script": "https://github.com/tin0521/mge/raw/main/cyclops_starwars.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/41f5f030-mxh2gqc0-1-ubh1s-cyclops-wars.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -6112,35 +6141,6 @@
               "name": "Starlight",
               "icon": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Starlight_Skin_Tag.png/revision/latest/scale-to-width-down/75",
               "file": "Starlight Skin Tag.png"
-            },
-            {
-              "id": "cyclops",
-              "name": "cyclops",
-              "icon": "",
-              "file": ""
-            },
-            {
-              "id": "mage",
-              "name": "mage",
-              "icon": "",
-              "file": ""
-            }
-          ],
-          "name": ""
-        },
-        {
-          "id": "cyclops_007",
-          "skin_name": "Spongebob",
-          "image": "https://github.com/tin0521/dec2025/raw/main/cyclops_sponge.png",
-          "script": "https://github.com/zetsuya05/january/raw/main/cyclops_spongebob.zip",
-          "featured": false,
-          "enabled": true,
-          "tags": [
-            {
-              "id": "spongebob",
-              "name": "spongebob",
-              "icon": "",
-              "file": ""
             },
             {
               "id": "cyclops",
@@ -6293,7 +6293,7 @@
           "id": "dyrroth_007",
           "skin_name": "Guile",
           "image": "https://raw.githubusercontent.com/missnapokita/june26-image/main/Hero1859_CAB_5f9f3135db0a79ca16810c2154deccfd.png",
-          "script": "https://github.com/missnapokita/sep26/raw/refs/heads/main/dy%20st.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/784c2972-mxh2lutu-1-izbv5-dy-s.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -6303,7 +6303,7 @@
           "id": "dyrroth_008",
           "skin_name": "Guile 2",
           "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/Picsart_26-07-26_15-09-57-359.png",
-          "script": "https://github.com/Meow00001/Files/raw/main/Dyrroth/Dyrroth%20Default/Dyrroth%20Street%20Fighter%20-%20Guile%20(Outfit%202).zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2004b353-mxh2m8z6-1-tgvho-dy-s1.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -8631,7 +8631,7 @@
           "id": "gloo_003",
           "skin_name": "Patrick",
           "image": "https://github.com/tin0521/dec2025/raw/main/gloo_sponge.png",
-          "script": "https://github.com/zetsuya05/january/raw/main/gloo_patrick.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/fa3c5b8c-mxh2078d-1-s6qf7-glo-sp.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -9065,7 +9065,7 @@
           "id": "granger_006",
           "skin_name": "Megatron",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c6/Hero798-portrait.png/revision/latest?cb=20220525165847",
-          "script": "https://github.com/tin0521/mm/raw/main/granger_transformer.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/7d2604a9-mxh34pdc-1-2yq88-granger-trans.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -9555,7 +9555,7 @@
           "id": "guinevere_012",
           "skin_name": "Chun-Li",
           "image": "https://raw.githubusercontent.com/missnapokita/june26-image/main/Hero108013_CAB_4714dc213e61978cf2789baeabb62f3b.png",
-          "script": "https://github.com/missnapokita/sep26/raw/refs/heads/main/guin%20st.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/0aefef76-mxh2mtdm-1-c2jgy-guin-s.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -9565,7 +9565,7 @@
           "id": "guinevere_014",
           "skin_name": "Chun-Li 2",
           "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/Picsart_26-07-26_15-12-46-294.jpg",
-          "script": "https://github.com/Meow00001/Files/raw/main/Guinevere/Guinevere%20Default/Guinevere%20Street%20Figther%20-%20Chun%20Li%20(Outfit%202).zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/b56ae9af-mxh2nan1-1-cefh2-guin-s1.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -11452,7 +11452,7 @@
           "id": "helcurt_006",
           "skin_name": "Kaiju of the Deep",
           "image": "https://raw.githubusercontent.com/missnapokita/june26-image/main/Hero518_CAB_d0359f3abb45a82e82b935e646015961.png",
-          "script": "https://raw.githubusercontent.com/missnapokita/vulcan-skins/main/hc%20vulcan.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/30bd562c-mxh30fz1-1-xz0je-hc-vulcan.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -12512,7 +12512,7 @@
           "id": "johnson_003",
           "skin_name": "Optimus Prime",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero327-portrait.png/revision/latest?cb=20220525165018",
-          "script": "https://github.com/tin0521/tnk/raw/main/johnson_transformer.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/90636d02-mxh356bf-1-jrm6i-js-trans.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -14442,7 +14442,7 @@
           "id": "kimmy_004",
           "skin_name": "First Order Jet Trooper",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Hero717-portrait.png/revision/latest?cb=20220628180011",
-          "script": "https://github.com/tin0521/mm/raw/main/kimmy_starwars.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9706f270-mxh2h5ib-1-oklt2-kimmy-wars.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -19969,7 +19969,7 @@
           "id": "paquito_010",
           "skin_name": "Ryu",
           "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/ryu.png",
-          "script": "https://github.com/missnapokita/sep26/raw/refs/heads/main/paq%20st.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/28949f4d-mxh2nviy-1-ukpze-paq-s.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -19979,7 +19979,7 @@
           "id": "paquito_011",
           "skin_name": "Ryu 2",
           "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/ryu%202.png",
-          "script": "https://github.com/Mr-Nutcracker/ntx/raw/main/Paquito/Paquito%20Default/Paquito%20Street%20Fighter%20-%20Ryu%20(Outfit%201).zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/daeb0392-mxh2ogjg-1-0xgm0-paq-s1.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
@@ -20593,7 +20593,7 @@
           "id": "popol_and_kupa_003",
           "skin_name": "Soundwave and Ravage",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Hero945-portrait.png/revision/latest?cb=20220525170232",
-          "script": "https://github.com/tin0521/mm/raw/main/popol_transformer.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2a005859-mxh35opv-1-abv5p-popol-trans.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -21073,7 +21073,7 @@
           "id": "roger_007",
           "skin_name": "Grimlock",
           "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/31/Hero399-portrait.png/revision/latest?cb=20220525165139",
-          "script": "https://github.com/tin0521/ff/raw/main/roger_transformer.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/9a1bf43a-mxh365gf-1-qbxug-roger-trans.zip",
           "featured": false,
           "enabled": true,
           "tags": [
@@ -22153,7 +22153,7 @@
           "id": "sun_008",
           "skin_name": "Celestial Rebel",
           "image": "https://raw.githubusercontent.com/missnapokita/vulcan-skins/main/HLqK_vTaEAAhodw.jpg",
-          "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/CCTitans/Sun.Collector.Titan.Replace.Default.-.K4IJ1.zip",
+          "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/2d38e70b-mxh30xxy-1-n5rkf-sun-vulcan.zip",
           "featured": false,
           "enabled": true,
           "tags": [],
