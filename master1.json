@@ -2,8 +2,8 @@
   {
     "hero_name": "Fanny",
     "skin_name": "Galactic Starhawk",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90SGcf5CUdCzIAUQHWMwo4gCm8YRTngSnh8e4Eu4ut7cRvYJyg9q8lzAE&s=10",
-    "logo": "",
+    "image": "https://github.com/tin0521/January_2026/blob/main/fanny%20legend.jpg?raw=true",
+    "logo": "https://raw.githubusercontent.com/missnapokita/game_boss/main/legend-f705dcd5b333.webp",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_3391df36d6dcc54dd1c417098e15ec59.png",
     "script": "https://github.com/zetsuya05/nov29/raw/main/fanny_def_legend.zip",
     "hero_id": "Fanny"
@@ -11,8 +11,8 @@
   {
     "hero_name": "Alucard",
     "skin_name": "Obsidian Blade",
-    "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Alucard_Obsidian_Blade.png/revision/latest?cb=20260202013614",
-    "logo": "",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Hero077-portrait.png/revision/latest/scale-to-width-down/150?cb=20260603013303",
+    "logo": "https://raw.githubusercontent.com/missnapokita/game_boss/main/legend-f705dcd5b333.webp",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_0f51b6906e08897aa02330d65b0deeac.png",
     "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alucard_def_legend.zip",
     "hero_id": "Alucard"
@@ -20,8 +20,8 @@
   {
     "hero_name": "Kagura",
     "skin_name": "Feast of Eternity",
-    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HOjSZTwaMAA5-lO.jpg",
-    "logo": "",
+    "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/port/kagura.png",
+    "logo": "https://raw.githubusercontent.com/missnapokita/game_boss/main/legend-f705dcd5b333.webp",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_da424b020b8ac8235d64a1b8a09aa749.png",
     "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/kagura_def_legend.zip",
     "hero_id": "Kagura"
@@ -29,8 +29,8 @@
   {
     "hero_name": "Alpha",
     "skin_name": "Revenant of Roses",
-    "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Alpha_%28Revenant_of_Roses%29.jpg/revision/latest?cb=20250301020356",
-    "logo": "",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero289-portrait.png/revision/latest/scale-to-width-down/150?cb=20250307123855",
+    "logo": "https://raw.githubusercontent.com/missnapokita/game_boss/main/legend-f705dcd5b333.webp",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_86c9f91f530727db6498f920d19180d1.png",
     "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/alpha_def_legend.zip",
     "hero_id": "Alpha"
@@ -38,28 +38,10 @@
   {
     "hero_name": "Saber",
     "skin_name": "Codename Storm",
-    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(10).jpeg",
-    "logo": "",
+    "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Hero034-portrait.png/revision/latest/scale-to-width-down/150?cb=20260603011956",
+    "logo": "https://raw.githubusercontent.com/missnapokita/game_boss/main/legend-f705dcd5b333.webp",
     "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_6bbfac806f29d29f17fea9e98d2d2fee.png",
     "script": "https://github.com/zetsuya05/nov29/raw/refs/heads/main/saber_def_legend.zip",
     "hero_id": "Saber"
-  },
-  {
-    "hero_name": "Lukas",
-    "skin_name": "Naruto",
-    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(11).jpeg",
-    "logo": "",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_1_9_20/100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
-    "script": "https://github.com/zetsuya05/nov29/raw/main/lukas_def_naruto.zip",
-    "hero_id": "Lukas"
-  },
-  {
-    "hero_name": "Obsidia",
-    "skin_name": "Impeatrix Arashi",
-    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053725392.jpg",
-    "logo": "",
-    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage_1_9_20/100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
-    "script": "https://github.com/zetsuya05/nov29/raw/main/obsidia_def_aspirant.zip",
-    "hero_id": "Obsidia"
   }
 ]
